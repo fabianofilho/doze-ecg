@@ -14,7 +14,7 @@ App interativo de ECG para doenças tempo-sensíveis (Doze por Oito Cardiologia)
 
 ### EM PROGRESSO (parado aqui, para retomar)
 - Nada em andamento. Árvore limpa em origin/main (`2a19c43`).
-  - **Como retomar:** `cd ~/Projetos/doze-ecg && npm install && npm run dev -- --port 5200`
+  - **Como retomar:** na raiz do repositório, `npm install && npm run dev -- --port 5200`
 
 ### PROXIMOS PASSOS NA ORDEM
 - [ ] **Decidir o deploy (Pages ou Vercel)**: `vercel.json` e `base: '/'` no `vite.config.ts` indicam Vercel; o script `deploy` (gh-pages), o README e o ARQUITETURA.md (`base: '/ecg-learning/'`) indicam Pages. Depois, alinhar README, ARQUITETURA.md e scripts à escolha. Fonte: package.json, vite.config.ts, vercel.json.
